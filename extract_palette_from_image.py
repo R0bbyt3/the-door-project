@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 
 from sklearn.cluster import MiniBatchKMeans
-from skimage.color import rgb2lab, lab2rgb, deltaE_ciede2000
+from skimage.color import rgb2lab, lab2rgb
 
 @dataclass(frozen=True)
 class PaletteColor:
